@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/frontend/html-foundations/Project-Sign-up-Form.css">
+    <link rel="icon" href="/frontend/images/favicon" type="image/x-icon"> 
+    <style>@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+SC:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="container-left">
+            <img src="/frontend/images/form_plant.jpg" alt="A plant" style="width: 100%; height: auto;">
+            <div class="credit">
+            <p>Photo by 
+                <a href="https://unsplash.com/photos/green-and-blue-leaves-plants-lRcoPGrwkv0" target="_blank"  rel="noopener noreferrer">Annie Spratt   
+                </a> on Unsplash
+            </p>
+            </div>
+            <div class="logo">
+                <img src="/frontend/images/circle.svg" alt="My Logo">
+                <p>WF</p>
+            </div>
+        </div>
+        <div class="container-right">
+            <div class="container-right-header">
+                <h1>Welcome to My Sign Up Form</h1>
+                <p>Please fill out the form below to create an account.</p>
+            </div>
+            <div class="form-container">
+            <h1>Sign Up Form</h1>
+            <form action="#" method="post" id="grid-form">
+                <div class="form-group">
+                    <label for="firstName">First Name:</label>
+                    <input type="text" id="firstName" name="firstName" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Last Name:</label>
+                     <input type="text" id="lastName" name="lastName" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password:</label>
+                    <input type="password" id="confirm-password" name="confirm-password" required>
+                    </div>
+            </form>
+            </div>
+            <div class="form-submit">
+                <button type="submit" form="grid-form">Create account</button>
+                <p>Already have an account? <a href="login.html">Login</a>
+                </p>
+            </div>
+        </div>    
+    </div>
+    <script src="Signup-validation.js"></script>
+</body>
+</html>

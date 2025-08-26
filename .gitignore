@@ -1,0 +1,22 @@
+# Environment variables
+signup-backend/.env
+
+# Dependency folders
+signup-backend/node_modules/
+frontend/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log
+yarn-error.log*
+logs
+*.log
+
+# System files
+.DS_Storegit 
+Thumbs.db
+
+# Optional: build/output folders (if you generate any)
+dist/
+build/
+
